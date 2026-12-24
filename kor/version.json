@@ -1,0 +1,14 @@
+{
+ "web": {
+  "v": 1,
+  "url": "app.html",
+  "sha256": "a3ff07b6fefcfd046941c72570a454e3235cbf7c0f1976b1394d84885a8187bb",
+  "minApk": 1
+ },
+ "apk": {
+  "v": 1,
+  "name": "1.0",
+  "url": "kor.apk",
+  "sha256": "9eb4a0d94c63e8a7886168e003d0a9fbbdddab3a095ea0b94532678575af32fa"
+ }
+}
