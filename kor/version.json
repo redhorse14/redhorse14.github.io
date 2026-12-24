@@ -1,14 +1,14 @@
 {
  "web": {
-  "v": 5,
+  "v": 6,
   "url": "app.html",
-  "sha256": "0c96cabd8f0b59641e3da0b316c5a0da7b2891b7cb1df20f87dbbfdd6c780f05",
+  "sha256": "865a30a5c47d1cb7345b852d025e85bc7f7b1a685233be5d971f18af96533af5",
   "minApk": 1
  },
  "apk": {
-  "v": 4,
-  "name": "1.3",
+  "v": 5,
+  "name": "1.4",
   "url": "kor.apk",
-  "sha256": "904775b582a0d8c164389fb1c494ca85a66ac214fc5e23266bec137505eafaa3"
+  "sha256": "d6c20089844619d54186d44ffb240eedd8c184e1408f9f2f65348710ab3502fd"
  }
 }
